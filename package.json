@@ -1,0 +1,26 @@
+{
+  "name": "compress-images",
+  "version": "1.0.0",
+  "description": "Compress images to WebP format while maintaining good quality",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "compress": "node index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-progress": "^3.12.0",
+    "commander": "^12.0.0",
+    "glob": "^10.3.10",
+    "sharp": "^0.32.6"
+  },
+  "keywords": [
+    "image",
+    "compress",
+    "webp",
+    "sharp"
+  ],
+  "author": "",
+  "license": "MIT"
+}
